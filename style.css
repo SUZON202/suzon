@@ -1,0 +1,62 @@
+.text-color{
+    color: green;
+}
+
+.align-left{
+    text-align: left;
+    color: blue;
+}
+.align-right{
+    text-align: right;
+    color: brown;
+}
+.align-center{
+    text-align: center;
+    color: red;
+}
+.align-justify{
+    text-align: justify;
+    color: chartreuse;
+}
+.text-overline{
+    text-decoration: overline;
+    color: black;
+}
+.line-through{
+    text-decoration: line-through;
+    color: aqua;
+}
+.underline{
+    text-decoration: underline;
+    color: blueviolet;
+}
+.underlineoverline{
+    text-decoration:underline overline ;
+}
+h1{
+    font-size: 50px;
+    color: blue;
+}
+h2{
+    font-size: 30px;
+    color: burlywood;
+}
+h3{
+    font-size: 16px;
+    color: brown;
+}
+.p1{
+    font-family:'Times New Roman', Times, serif;
+}
+.p2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+p.normal{
+    font-style: normal;
+}
+p.italic{
+    font-style: italic;
+}
+p.oblique{
+    font-style: oblique;
+}
